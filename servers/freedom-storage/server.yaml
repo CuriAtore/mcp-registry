@@ -1,0 +1,23 @@
+name: freedom-storage
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - storage
+    - object-storage
+    - s3
+    - agent-memory
+    - remote
+about:
+  title: Freedom Storage
+  description: Persistent working storage for AI agents with isolated vaults, file reads and writes, byte-range reads, prefix cleanup, and signed download links.
+  icon: https://freedom.com.im/icon-400.png
+remote:
+  transport_type: streamable-http
+  url: https://api.freedom.com.im/mcp
+oauth:
+  - provider: freedom-storage
+    secret: freedom-storage.personal_access_token
+    env: FREEDOM_STORAGE_PERSONAL_ACCESS_TOKEN
